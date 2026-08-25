@@ -1,0 +1,21 @@
+{
+  "modelo_final": "Regressão linear múltipla",
+  "features": [
+    "temp_09h",
+    "umidade_09h",
+    "pressao_09h",
+    "precipitacao_09h",
+    "nuvens_09h",
+    "vento_09h",
+    "cidade",
+    "mes"
+  ],
+  "alvo": "temp_15h",
+  "criterio_escolha": "Menor complexidade entre modelos com RMSE até 2% acima do melhor RMSE.",
+  "MAE_teste": 1.6787310847295909,
+  "RMSE_teste": 2.1787344113867673,
+  "R2_teste": 0.7241096373306832,
+  "data_inicio_base": "2022-01-01",
+  "data_fim_base": "2025-12-31",
+  "linhas_base": 5844
+}
