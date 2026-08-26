@@ -94,8 +94,3 @@ Não é feita apenas pelo maior R². Entre modelos com RMSE até 2% acima do mel
 - apenas quatro cidades;
 - extrapolação é menos confiável;
 - desempenho futuro pode diferir do teste.
-
-## Possível melhoria
-Uma variável futura de interesse é **radiação solar**, além de ponto de orvalho, rajadas e horários intermediários.
-
-Weather data by Open-Meteo.com — CC BY 4.0.
