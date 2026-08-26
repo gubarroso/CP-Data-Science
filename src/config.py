@@ -9,6 +9,8 @@ ARQUIVO_TRATADO = PASTA_DADOS / "clima_tratado.csv"
 ARQUIVO_MODELO = PASTA_MODELO / "modelo_final.joblib"
 ARQUIVO_METRICAS = PASTA_MODELO / "metricas.csv"
 ARQUIVO_METADATA = PASTA_MODELO / "metadata.json"
+ARQUIVO_PREDICOES = PASTA_MODELO / "predicoes_teste.csv"
+ARQUIVO_LIMITES = PASTA_MODELO / "limites_observados.json"
 
 DATA_INICIO = "2022-01-01"
 DATA_FIM = "2025-12-31"

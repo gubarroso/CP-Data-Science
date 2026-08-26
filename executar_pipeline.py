@@ -8,18 +8,16 @@ def main():
     print("1/3 - COLETA DOS DADOS HISTÓRICOS")
     print("=" * 70)
     df_raw = coletar_dados(salvar=True)
-
     print("\n" + "=" * 70)
     print("2/3 - PREPARAÇÃO DA BASE")
     print("=" * 70)
     df = preparar_dados(df_raw=df_raw, salvar=True)
-
     print("\n" + "=" * 70)
-    print("3/3 - TREINAMENTO E AVALIAÇÃO")
+    print("3/3 - TREINAMENTO, AVALIAÇÃO E ARTEFATOS")
     print("=" * 70)
     avaliacao = treinar_e_avaliar(df)
+    print("\nComparação dos modelos:")
     print(avaliacao["metricas"].to_string(index=False))
-
     nome = salvar_modelo_final(df, avaliacao)
     print("\nPipeline concluído com sucesso.")
     print(f"Modelo escolhido: {nome}")

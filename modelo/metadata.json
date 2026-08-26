@@ -17,5 +17,6 @@
   "R2_teste": 0.7241096373306832,
   "data_inicio_base": "2022-01-01",
   "data_fim_base": "2025-12-31",
-  "linhas_base": 5844
+  "linhas_base": 5844,
+  "observacao": "As métricas são do teste cronológico. O modelo final é reajustado na base completa somente após a avaliação."
 }

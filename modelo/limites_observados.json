@@ -1,0 +1,46 @@
+{
+  "temp_09h": {
+    "min": 3.6,
+    "max": 35.1
+  },
+  "umidade_09h": {
+    "min": 21.0,
+    "max": 100.0
+  },
+  "pressao_09h": {
+    "min": 900.0,
+    "max": 1031.3
+  },
+  "precipitacao_09h": {
+    "min": 0.0,
+    "max": 8.9
+  },
+  "nuvens_09h": {
+    "min": 0.0,
+    "max": 100.0
+  },
+  "vento_09h": {
+    "min": 0.0,
+    "max": 43.1
+  },
+  "cidade": [
+    "Belo Horizonte",
+    "Curitiba",
+    "Rio de Janeiro",
+    "São Paulo"
+  ],
+  "mes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}
