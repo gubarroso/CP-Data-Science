@@ -2,6 +2,13 @@
 
 Projeto acadêmico para prever a **temperatura às 15h** com base em condições meteorológicas observadas às **09h**.
 
+## Alunos
+
+- **Matheus Kitamura** — RM563205
+- **Gustavo Barroso** — RM565705
+- **Victor Alves** — RM565723
+- **João Guida** — RM565244
+
 ## Pergunta de pesquisa
 > Em que medida as condições meteorológicas observadas às 09h ajudam a explicar e prever a temperatura às 15h em diferentes cidades brasileiras?
 
@@ -83,6 +90,10 @@ Abra `notebook.ipynb` e use **Run All**. Ele inclui:
 streamlit run app.py
 ```
 A aplicação contém formulário, aviso de extrapolação, amostra e estatísticas da base, gráficos exploratórios, métricas, real x previsto, resíduos e maiores erros.
+
+É possível acessar a aplicação de forma online pelo seguinte link:
+
+https://weatherreg-cp.streamlit.app/
 
 ## Escolha do modelo
 Não é feita apenas pelo maior R². Entre modelos com RMSE até 2% acima do melhor, prefere-se o de menor complexidade.
